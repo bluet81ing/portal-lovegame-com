@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 指南与生活</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f7f3ed;
+            font-family: 'Georgia', 'Times New Roman', 'Noto Serif SC', serif;
+            color: #2c2b28;
+            line-height: 1.7;
+            padding: 2rem 1.2rem;
+            max-width: 880px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            background: #eae2d4;
+            padding: 2.8rem 1.8rem 2.2rem;
+            margin-bottom: 2.8rem;
+            border-radius: 16px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            border: 1px solid #d9cebb;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            color: #3e362e;
+            margin-bottom: 0.4rem;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1rem;
+            color: #6a5f53;
+            border-top: 1px solid #c8bbaa;
+            display: inline-block;
+            padding-top: 0.6rem;
+            margin-top: 0.2rem;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            background: #faf7f2;
+            padding: 1.4rem 1.8rem;
+            border-left: 5px solid #b8a693;
+            border-radius: 8px;
+            margin-bottom: 2.4rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .section-card {
+            background: #fcfaf6;
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e6ddd0;
+        }
+
+        .section-card h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #4d4136;
+            border-bottom: 1px dashed #d1c4b4;
+            padding-bottom: 0.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-card p {
+            margin-bottom: 1rem;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background: #ede6db;
+            padding: 1.2rem 1.6rem;
+            border-radius: 10px;
+            margin: 1.2rem 0 0.6rem;
+            border-left: 4px solid #9b8b78;
+            font-style: normal;
+        }
+
+        .highlight-box strong {
+            color: #3b332b;
+        }
+
+        .faq-item {
+            margin-bottom: 1.2rem;
+        }
+
+        .faq-item summary {
+            font-weight: 500;
+            cursor: pointer;
+            color: #4d4136;
+            padding: 0.3rem 0;
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-item summary::before {
+            content: "▸";
+            margin-right: 0.6rem;
+            color: #9b8b78;
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+
+        .faq-item[open] summary::before {
+            transform: rotate(90deg);
+        }
+
+        .faq-item details p {
+            padding-left: 1.8rem;
+            color: #4f473e;
+            margin-top: 0.3rem;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #d9cebb;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #6a5f53;
+        }
+
+        .footer-note a {
+            color: #4d3e2e;
+            text-decoration: underline wavy #b8a693 1px;
+            text-underline-offset: 4px;
+            font-weight: 500;
+            padding: 0 4px;
+        }
+
+        .footer-note a:hover {
+            background: #e0d5c6;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .btn-soft {
+            display: inline-block;
+            background: #e1d7ca;
+            padding: 0.5rem 1.4rem;
+            border-radius: 40px;
+            font-size: 0.95rem;
+            color: #322c24;
+            text-decoration: none;
+            border: 1px solid #cbbcac;
+            transition: background 0.25s, box-shadow 0.2s;
+        }
+
+        .btn-soft:hover {
+            background: #d1c3b0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1.4rem 0.8rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .section-card {
+                padding: 1.2rem 1rem;
+            }
+            .hero {
+                padding: 1.8rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>爱游戏</h1>
+    <div class="subtitle">一份简明的指南 · 一种日常的陪伴</div>
+</div>
+
+<div class="lead">
+    「爱游戏」不是一个口号，而是一个可以随时停靠的站点。这里没有喧哗的榜单，只有关于游戏如何渗透进生活的诚恳记录。
+</div>
+
+<div class="section-card">
+    <h2>从何处开始</h2>
+    <p>许多人在寻找游戏时，常被海量资讯淹没。而<a href="https://portal-lovegame.com">爱游戏</a>的出发点恰好相反：它更像一份经过筛选的笔记本，记录着那些值得重复打开的作品、开发者的简短访谈，以及普通玩家写下的真实感受。</p>
+    <p>你不必精通任何术语，也不必担心跟不上潮流。每一篇内容都试图用日常语言说清楚——这个游戏为什么打动我，它适合什么样的时刻，以及它可能带给你的那一点点不同。如果你恰好也喜欢平实、不赶时间的阅读，这里或许能成为你的一个去处。</p>
+</div>
+
+<div class="section-card">
+    <h2>不止于推荐</h2>
+    <p>这个站点并不追求“最全”或“最新”。它更关心的是：在屏幕亮起之前，我们如何与一段代码产生情感连接。有的文章讨论手柄握持的触感，有的回忆某个关卡里突然出现的岔路，还有的只是安静地描述一个像素角色如何陪你度过失眠的夜晚。</p>
+    <div class="highlight-box">
+        <strong>一点提醒：</strong> 你在这里看到的所有文字，都来自真实的使用体验，而非厂商通稿。偶尔会有主观的偏爱，但那就是人的部分——爱游戏，某种程度上也是爱那个在游戏中发呆、紧张、或大笑的自己。
+    </div>
+    <p>如果你厌倦了短视频式的速通攻略，或者想找一个能慢慢读、反复想的角落，不妨推开这扇门。里面的世界不大，但很干净。</p>
+</div>
+
+<div class="section-card">
+    <h2>常见想法 · 简短回应</h2>
+    <details class="faq-item">
+        <summary>这个网站适合完全的新手吗？</summary>
+        <p>适合。大多数文章都从零讲起，不预设你知道任何游戏术语。你只需要带着好奇心就够了。</p>
+    </details>
+    <details class="faq-item">
+        <summary>内容更新频繁吗？</summary>
+        <p>不追求日更。每一篇都经过打磨，可能是每周一两篇，也可能是某个月突然多写了几段。质量比数量重要。</p>
+    </details>
+    <details class="faq-item">
+        <summary>是否接受投稿或建议？</summary>
+        <p>目前以编辑个人视角为主，但如果你有特别想聊的游戏，可以通过站内方式留言——虽然回复可能不会很快。</p>
+    </details>
+    <p style="margin-top: 0.8rem; font-size: 0.95rem; color: #5f5549;">如果你还有更多疑问，最好的办法是直接去逛逛。<a href="https://portal-lovegame.com" style="text-decoration: underline; color: #4d3e2e;">爱游戏</a>的每一页都在等你翻开。</p>
+</div>
+
+<div class="footer-note">
+    <p>页面内容以个人视角书写，不构成任何形式的购买建议或权威测评。</p>
+    <p style="margin-top: 0.6rem;">
+        <a href="https://portal-lovegame.com" class="btn-soft">爱游戏</a>
+    </p>
+    <p style="margin-top: 1rem; font-size: 0.85rem; color: #8a7e71;">— 用平实的语言，记录与游戏有关的日子 —</p>
+</div>
+
+</body>
+</html>

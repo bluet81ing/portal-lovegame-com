@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bluet81ing.github.io/portal-lovegame-com/sitemap.xml
